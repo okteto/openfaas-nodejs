@@ -15,7 +15,7 @@
 
 1. Update `stack.yaml` so the image name uses your namespace instead of `rberrelleza`
 
-1. [Login to the Okteto Registry](https://okteto.com/docs/cloud/registry#authentication) 
+1. [Login to the Okteto Registry](https://www.okteto.com/docs/application-environments/build-service/#okteto-registry) 
 
         docker login registry.cloud.okteto.net
 
